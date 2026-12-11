@@ -1,0 +1,20 @@
+{
+ "id": "v20261211181802",
+ "tema": "Como funciona carregador de celular",
+ "estilo": "explica3d",
+ "titulo": "Como Funciona o Carregador de Celular",
+ "legenda": "Você sabia que tem uma mini usina elétrica dentro do seu carregador? Ele doma mais de duzentos volts em milissegundos sem fritar seu celular! ⚡ O seu esquenta muito quando tá na tomada? Conta aqui nos comentários! #tecnologia #curiosidades #ciencia #engenharia",
+ "falas": [
+  "Como esse bloquinho minúsculo transforma a eletricidade mortal da tomada no alimento do seu celular sem explodir tudo?",
+  "Da tomada saem 127 ou 220 volts alternados, uma onda violenta que queimaria a bateria instantaneamente.",
+  "Quatro pequenos diodos formam uma ponte retificadora, forçando a corrente a viajar em uma única direção direta.",
+  "Um capacitor gigante atua como uma represa, suavizando as ondas elétricas e eliminando oscilações brutas da energia.",
+  "Um transistor minúsculo liga e desliga milhares de vezes por segundo, transformando a eletricidade em pulsos ultrarrápidos.",
+  "Esses pulsos entram num mini transformador magnético que derruba a voltagem violenta para seguros cinco volts.",
+  "Diodos e capacitores de saída filtram qualquer ruído restante, criando uma linha de energia lisa e estável.",
+  "O chip controlador conversa com o smartphone pelo cabo USB para entregar apenas a potência exata necessária.",
+  "Agora cinco volts limpos enchem a bateria! O seu carregador costuma esquentar muito durante a carga?"
+ ],
+ "criado": "2026-12-11T18:24:03",
+ "status": "previa"
+}
