@@ -1,0 +1,17 @@
+{
+ "id": "v20261211193301",
+ "tema": "Atue como um roteirista especialista em vídeos virais de curiosidades para YouTube Shorts, Reels e TikTok, e também como diretor de arte 3D.\n\nCrie um roteiro completo para um vídeo vertical (9:16) com duração exata de **63 segundos** (aproximadamente 150 a 165 palavras de narração em ritmo dinâmico) sobre o tema: [um chuveiro de banheiro].\n\nRegras do roteiro:\n1. Gancho (0s a 4s): Uma frase curta, impactante ou pergunta intrigante que prenda a atenção imediatamente, sem introduções como \"Olá pessoal\" ou \"Você sabia\".\n2. Desenvolvimento (4s a 53s): Divida a explicação em micro-blocos de 4 a 6 segundos cada, mantendo o ritmo rápido, com revelações progressivas (\"Mas o detalhe mais estranho é...\", \"O que quase ninguém percebe é...\").\n3. Fechamento em loop (53s a 63s): Uma conclusão surpreendente que conecte o final de volta ao gancho inicial para incentivar a repetição do vídeo.\n\nFormato da resposta (entregue em uma tabela com 4 colunas):\n- Coluna 1: Tempo (ex: 00s - 04s)\n- Coluna 2: Narração (texto exato para locução em português, natural e envolvente)\n- Coluna 3: Ideia Visual (o que acontece na tela em português)\n- Coluna 4: Prompt 3D (comando em inglês pronto para gerar a imagem, sempre no estilo: \"Stylized 3D Pixar-inspired render, cute and expressive educational diorama, vibrant colors, dramatic rim lighting, soft depth of field, clean composition, 9:16 vertical aspect ratio, ultra-detailed, no text, no watermarks\").",
+ "estilo": "curio",
+ "titulo": "O Mistério do Chuveiro Elétrico",
+ "legenda": "Você sabia que o chuveiro elétrico é uma obra-prima da física? Ele une água e alta voltagem de forma genial! ⚡ Você já tomou choque no registro? Deixe nos comentários! #curiosidades #ciencia #banho #engenharia",
+ "falas": [
+  "Seu chuveiro elétrico junta duzentos e vinte volts com água corrente, e isso devia te eletrocutar todo santo dia.",
+  "Theo descobriu que a água comum conduz corrente, transformando o banho quente em um perigo invisível dentro de casa.",
+  "O segredo genial está na resistência espiral, que aquece o fluxo velozmente antes que a eletricidade alcance a sua pele.",
+  "A própria coluna de água funciona como resistência natural, desviando a carga mortal diretamente para o fio terra protetor.",
+  "Essa engenhoca brilhante desafia o medo de choque e mantém seu banho quentinho cem por cento seguro todos os dias."
+ ],
+ "criado": "2026-12-11T19:34:12",
+ "status": "erro",
+ "erro": "imagens: A cota grátis de imagens de hoje acabou. Ela renova às 21h (horário de Brasília)."
+}
