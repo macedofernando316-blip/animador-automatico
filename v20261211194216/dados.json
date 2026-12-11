@@ -1,0 +1,17 @@
+{
+ "id": "v20261211194216",
+ "tema": "Atue como um roteirista especialista em vídeos virais de curiosidades para YouTube Shorts, Reels e TikTok, e também como diretor de arte 3D.\n\nCrie um roteiro completo para um vídeo vertical (9:16) com duração exata de **63 segundos** (aproximadamente 150 a 165 palavras de narração em ritmo dinâmico) sobre o tema: [como funciona um chuveiro de banheiro].\n\nRegras do roteiro:\n1. Gancho (0s a 4s): Uma frase curta, impactante ou pergunta intrigante que prenda a atenção imediatamente, sem introduções como \"Olá pessoal\" ou \"Você sabia\".\n2. Desenvolvimento (4s a 53s): Divida a explicação em micro-blocos de 4 a 6 segundos cada, mantendo o ritmo rápido, com revelações progressivas (\"Mas o detalhe mais estranho é...\", \"O que quase ninguém percebe é...\").\n3. Fechamento em loop (53s a 63s): Uma conclusão surpreendente que conecte o final de volta ao gancho inicial para incentivar a repetição do vídeo.\n\nFormato da resposta (entregue em uma tabela com 4 colunas):\n- Coluna 1: Tempo (ex: 00s - 04s)\n- Coluna 2: Narração (texto exato para locução em português, natural e envolvente)\n- Coluna 3: Ideia Visual (o que acontece na tela em português)\n- Coluna 4: Prompt 3D (comando em inglês pronto para gerar a imagem, sempre no estilo: \"Stylized 3D Pixar-inspired render, cute and expressive educational diorama, vibrant colors, dramatic rim lighting, soft depth of field, clean composition, 9:16 vertical aspect ratio, ultra-detailed, no text, no watermarks\").",
+ "estilo": "curio",
+ "titulo": "O Segredo do Chuveiro Elétrico",
+ "legenda": "Você imaginava que existia tanta engenharia no seu banho diário? A ciência por trás das coisas comuns é surpreendente. 🚿 Me conta nos comentários: seu banho é morno ou fervendo? #curiosidades #ciencia #banho #animacao",
+ "falas": [
+  "Entrar embaixo de um chuveiro elétrico parece loucura, mas você nunca leva choque por um truque genial.",
+  "Quando você abre o registro, a pressão da água empurra uma borracha interna que liga a energia instantaneamente.",
+  "Lá dentro, uma mola metálica fica incandescente, fervendo a água em contato direto com a corrente elétrica.",
+  "O segredo é que a corrente prefere fugir pelo aterramento em vez de atravessar seu corpo molhado.",
+  "Essa física invisível transforma um perigo mortal no banho quente e seguro que você toma todos os dias."
+ ],
+ "criado": "2026-12-11T19:44:24",
+ "status": "erro",
+ "erro": "imagens: A cota grátis de imagens de hoje acabou. Ela renova às 21h (horário de Brasília)."
+}
